@@ -198,6 +198,9 @@ MoonClip-Deadlock-Linux/
 ## Shameless self-promo
 
 Look into making your recordings even better with my mod:
+
+[![](https://gamebanana.com/mods/embeddables/744179?type=large)](https://gamebanana.com/mods/744179)
+
 https://gamebanana.com/mods/744179
 
 ## License
